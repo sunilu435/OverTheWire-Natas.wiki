@@ -95,3 +95,24 @@ Using burp suite
 5. Access granted along with password for the next stage will be provided.
 
 Solution: aGoY4q2Dc6MgDq4oL4YtoKtyAg9PeHa1
+
+### Natas 6:
+url: http://natas6.natas.labs.overthewire.org/
+username: natas6
+password: aGoY4q2Dc6MgDq4oL4YtoKtyAg9PeHa1
+
+Here you need to input secret code to view the password for the next stage. There is also a "View sourcecode" link available. 
+Steps:
+1. Click the View sourcecode button.
+2. Carefully go through the function. You will find a file has been included "includes/secret.inc";
+3. Open the secret.inc by accessing http://natas6.natas.labs.overthewire.org/includes/secret.inc you will find a secret variable initialized with value "FOEIUWGHFEEUHOFUOIU". 
+4. Pass this code in the input box provided and click on submit button.
+5. You will get a message "Access Granted" along with the password for the next stage.
+
+Solution: 7z3hEENjQtflzgnT29q7wAvMNfZdh0i9
+
+### Natas 7:
+url: http://natas7.natas.labs.overthewire.org/
+username: natas7
+password: 7z3hEENjQtflzgnT29q7wAvMNfZdh0i9
+
