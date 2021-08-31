@@ -2,9 +2,9 @@ Welcome to the OverTheWire-Natas wiki!
 
 Let's Begin with the CTF. Visit the https://overthewire.org/wargames/natas/ there you will see the details regarding the Natas. Now, Head on to the CTF you can see the below details when you visit the site. 
 ### Natas 0: 
-### url: http://natas0.natas.labs.overthewire.org/
-### username: natas0 (given)
-### password: natas0 (given)
+url: http://natas0.natas.labs.overthewire.org/
+username: natas0 (given)
+password: natas0 (given)
 
 Just visit the url and provide the credentials. You will be presented with a page. 
 Steps: 
@@ -16,9 +16,9 @@ Solution: gtVrDuiDfck831PqWsLEZy5gyDz1clto
 
 Now edit your url to http://natas0.natas.labs.overthewire.org/ to http://natas1.natas.labs.overthewire.org/
 ### Natas 1:
-### url: http://natas1.natas.labs.overthewire.org/
-### username: natas1
-### password: gtVrDuiDfck831PqWsLEZy5gyDz1clto
+url: http://natas1.natas.labs.overthewire.org/
+username: natas1
+password: gtVrDuiDfck831PqWsLEZy5gyDz1clto
 
 Here right click is disabled! So use keyboard shortcut to Ctrl+Shift+I (Chrome) open the web inspector. 
 Steps:
@@ -29,9 +29,9 @@ Steps:
 Solution: ZluruAthQk7Q2MqmDeTiUij2ZvWy2mBi
 
 ### Natas 2:
-### url: http://natas2.natas.labs.overthewire.org/
-### username: natas2
-### password: ZluruAthQk7Q2MqmDeTiUij2ZvWy2mBi
+url: http://natas2.natas.labs.overthewire.org/
+username: natas2
+password: ZluruAthQk7Q2MqmDeTiUij2ZvWy2mBi
 
 
 
