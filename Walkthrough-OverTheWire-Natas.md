@@ -130,3 +130,35 @@ url: http://natas8.natas.labs.overthewire.org/
 username: natas8
 password: DBfUBfqQG69KvJvJ1iAbMoIpwSNQ9bWe
 
+This stage also looks similar to previous stage. upon clicking "View sourcecode" link. We can see the complete code.
+Steps:
+1. Convert the encodedSecret = "3d3d516343746d4d6d6c315669563362" code. Use cyberchef of any online converts to conver hex to ASCII values.
+2. Reverse the output and decode the base64. You will get the output as "oubWYf2kBq".
+3. Submit this in the provied box and you will get the password for the next stage.
+
+Solution: W0mMhUcRRnG8dcghE4qvk3JA9lGt8nDl
+
+### Natas 9:
+url: http://natas9.natas.labs.overthewire.org/
+username: natas9
+password: W0mMhUcRRnG8dcghE4qvk3JA9lGt8nDl
+
+Here command injection need to be done.
+Steps:
+1. Provide "n /etc/natas_webpass/natas10" in the input field and search.
+2. You will be provided with the password for the next stage.
+
+Solution: nOpp1igQAkUzaI1GUUjzn1bFVj7xCNzu
+
+### Natas 10:
+url: http://natas10.natas.labs.overthewire.org/
+username: natas10
+password: nOpp1igQAkUzaI1GUUjzn1bFVj7xCNzu
+
+Steps: 
+1. Provide input as "1 /etc/natas_webpass/natas11".
+2. You will get the password for the natas 11.
+
+Solution: U82q5TCMMQ9xuFoI3dYX61s7OZD9JKoK
+
+
