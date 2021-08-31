@@ -116,3 +116,11 @@ url: http://natas7.natas.labs.overthewire.org/
 username: natas7
 password: 7z3hEENjQtflzgnT29q7wAvMNfZdh0i9
 
+In this stage you have given links to 2 pages "Home" and "About".
+Steps:
+1. Right click and inspect the page. You will find a hint <!-- hint: password for webuser natas8 is in /etc/natas_webpass/natas8 -->
+2. Click on any one of the menu link. 
+3. Change the paramter value of page to /etc/natas_webpass/natas8 i.e http://natas7.natas.labs.overthewire.org/index.php?page=/etc/natas_webpass/natas8
+4. You will get the password for the natas8.
+
+Soluton: DBfUBfqQG69KvJvJ1iAbMoIpwSNQ9bWe
