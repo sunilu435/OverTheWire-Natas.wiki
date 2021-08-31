@@ -65,4 +65,33 @@ password: Z9tkRkWmpt9Qr7XrR5jWRkgOU901swEZ
 
 Message on screen
 Access disallowed. You are visiting from "" while authorized users should come only from "http://natas5.natas.labs.overthewire.org/"
+In this one you need to be come from proper channel to access the page. So for this you will need to capture and modify the packets.
+You need to start burp suite for this one.
+Steps:
+1. Configure burp suite to capture the packets.
+2. Once the page is loaded you can see a text along with a refresh button. 
+3. Turn "ON" intercept in burp suite. Open the page and click the "Refresh page" link.
+4. In burp suite you can find the captured packet. Modify the referrer to "http://natas5.natas.labs.overthewire.org"
+5. You will get a Access Granted Message along with the password for the next stage.
 
+Solution: iX6IOfmpN7AYOQGPwtn3fXpbaJVJcHfq
+
+### Natas 5:
+url: http://natas5.natas.labs.overthewire.org/
+username: natas5
+password: iX6IOfmpN7AYOQGPwtn3fXpbaJVJcHfq
+
+Upon login you will be presented with "Access disallowed. You are not logged in"
+Steps:
+1. Right Click and open the inspector.
+2. Goto Application Menu -> Cookies
+3. Edit the value of loggedin to 1
+4. Reload and there u have it....the password for the next stage.
+Using burp suite
+1. Configure burp suite to capture the packets.
+2. Reload the page and capture the request. Send that to repeater.
+3. If you notice carefully the cookie holds a value loggedin, whose value is 0.
+4. Modify loggedin to 1 and SEND.
+5. Access granted along with password for the next stage will be provided.
+
+Solution: aGoY4q2Dc6MgDq4oL4YtoKtyAg9PeHa1
